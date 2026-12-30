@@ -1,0 +1,43 @@
+{
+  "version": "coast-v1",
+  "currency": "USD",
+  "timezone": "America/Los_Angeles",
+  "event_types": {
+    "wedding": {
+      "base_cents": 1500000,
+      "menu_percent": 100,
+      "venues": {
+        "property": {"setup_cents": 0, "optional_tent_cents": 350000},
+        "beach": {"setup_cents": 500000}
+      }
+    },
+    "social": {
+      "base_cents": 250000,
+      "menu_percent": 60,
+      "venues": {
+        "indoors": {"setup_cents": 0, "max_guests": 75},
+        "outdoors": {"setup_cents": 0}
+      }
+    }
+  },
+  "selection_limits": {
+    "passed": {"min": 0, "max": 3, "distinct": true},
+    "dinner": {"min": 0, "max": 1, "courses": ["plated", "buffet"]},
+    "dessert": {"min": 0, "max": 1},
+    "cocktail": {"min": 0, "max": 1}
+  },
+  "required_fields": ["event_type", "date", "start_time", "guests", "venue", "passed", "dinner", "dessert", "cocktail", "dietary"],
+  "tent_required_for": ["property"],
+  "dietary_choices": ["none", "vegan"],
+  "minimum_guests": 1,
+  "max_auto_quote_guests": 150,
+  "minimum_notice_days": 7,
+  "quote_valid_days": 7,
+  "rounding": "half_up_per_adjusted_unit_cent",
+  "exclusions": ["tax", "gratuity", "custom_services"],
+  "review_reasons": ["customer_request", "short_notice", "large_event", "custom_request", "allergy_or_dietary_review", "availability_check"],
+  "draft_retention_hours": 24,
+  "owner_record_retention_days": 7,
+  "consent_version": "follow-up-v1",
+  "consent_text": "I agree to share my name, email and event details with Tideglass House for follow-up about this inquiry."
+}

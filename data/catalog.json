@@ -1,0 +1,51 @@
+{
+  "version": "coast-v1",
+  "business_name": "Tideglass House",
+  "currency": "USD",
+  "price_basis": "wedding_cents_per_guest",
+  "sources": {
+    "hors": "2026+Hors+d-oeuvres.pdf",
+    "buffet": "2026+Buffet+Dinners.pdf",
+    "plated": "2026+Plated+Dinners.pdf",
+    "desserts": "2025+Desserts.pdf",
+    "cocktails": "2025+Specialty+Cocktails.pdf",
+    "vegan": "2025+Vegan.pdf"
+  },
+  "items": [
+    {"id":"H1", "name":"Mini Twice Baked Potato", "course":"passed", "unit_cents":800, "source":"hors", "page":6},
+    {"id":"H2", "name":"Truffle Arancini", "course":"passed", "unit_cents":1000, "source":"hors", "page":6},
+    {"id":"H3", "name":"Fig Wrapped in Prosciutto", "course":"passed", "unit_cents":1200, "source":"hors", "page":6},
+    {"id":"H4", "name":"Grilled Shrimp on Lemon Grass Skewers", "course":"passed", "unit_cents":1500, "source":"hors", "page":6},
+    {"id":"H5", "name":"Traditional Mini Crab Cakes", "course":"passed", "unit_cents":1800, "source":"hors", "page":6},
+
+    {"id":"B1", "name":"Cantina Soft Tacos", "course":"buffet", "unit_cents":6000, "source":"buffet", "page":2},
+    {"id":"B2", "name":"Dinner in the Garden", "course":"buffet", "unit_cents":7000, "source":"buffet", "page":2},
+    {"id":"B3", "name":"Santa Maria BBQ", "course":"buffet", "unit_cents":8000, "source":"buffet", "page":2},
+    {"id":"B4", "name":"El Capitan", "course":"buffet", "unit_cents":9000, "source":"buffet", "page":3},
+    {"id":"B5", "name":"Wine Country", "course":"buffet", "unit_cents":11000, "source":"buffet", "page":4},
+
+    {"id":"P1", "name":"Lemon Brick Chicken", "course":"plated", "unit_cents":10000, "source":"plated", "page":2},
+    {"id":"P2", "name":"Red Wine Braised Boneless Beef Short Ribs", "course":"plated", "unit_cents":12500, "source":"plated", "page":3},
+    {"id":"P3", "name":"Pistachio Crusted Halibut with a Cilantro-Lime Beurre Blanc", "course":"plated", "unit_cents":14000, "source":"plated", "page":4},
+    {"id":"P4", "name":"Grilled Colorado Lamb Loin Filet, Rosemary and Black Pepper Rub", "course":"plated", "unit_cents":16000, "source":"plated", "page":4},
+    {"id":"P5", "name":"Seared Filet Mignon with Cabernet Reduction", "course":"plated", "unit_cents":18500, "source":"plated", "page":7},
+
+    {"id":"D1", "name":"New York Style Cheesecake", "course":"dessert", "unit_cents":1200, "source":"desserts", "page":4},
+    {"id":"D2", "name":"Almond Torte", "course":"dessert", "unit_cents":1500, "source":"desserts", "page":4},
+    {"id":"D3", "name":"Creme Brulee", "course":"dessert", "unit_cents":1700, "source":"desserts", "page":4},
+    {"id":"D4", "name":"Espresso Mousse Cake", "course":"dessert", "unit_cents":2000, "source":"desserts", "page":4},
+    {"id":"D5", "name":"Individual Warm Chocolate Cakes", "course":"dessert", "unit_cents":2500, "source":"desserts", "page":4},
+
+    {"id":"C1", "name":"Cowboy Lemonade", "course":"cocktail", "unit_cents":2000, "source":"cocktails", "page":2},
+    {"id":"C2", "name":"Honey Apple Crisps", "course":"cocktail", "unit_cents":2500, "source":"cocktails", "page":2},
+    {"id":"C3", "name":"The Pink Panther", "course":"cocktail", "unit_cents":3000, "source":"cocktails", "page":2},
+    {"id":"C4", "name":"Pomegranate Martini", "course":"cocktail", "unit_cents":3500, "source":"cocktails", "page":2},
+    {"id":"C5", "name":"Guava Chili Margarita", "course":"cocktail", "unit_cents":4500, "source":"cocktails", "page":2},
+
+    {"id":"V1", "name":"Chilled Vegetable Spring Rolls", "course":"passed", "unit_cents":800, "vegan":true, "source":"vegan", "page":2},
+    {"id":"V2", "name":"Portobello Skewers", "course":"passed", "unit_cents":1000, "vegan":true, "source":"vegan", "page":2},
+    {"id":"V3", "name":"Vegan Stack", "course":"buffet", "unit_cents":6500, "vegan":true, "source":"vegan", "page":3},
+    {"id":"V4", "name":"Vegan Paella", "course":"plated", "unit_cents":9500, "vegan":true, "source":"vegan", "page":5},
+    {"id":"V5", "name":"Dark Chocolate Covered Strawberries", "course":"dessert", "unit_cents":1000, "vegan":true, "source":"vegan", "page":4}
+  ]
+}

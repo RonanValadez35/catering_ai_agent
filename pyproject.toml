@@ -1,0 +1,23 @@
+[project]
+name = "catering-ai-agent"
+version = "0.1.0"
+description = "A portfolio project for simulating catering inquiries and estimates"
+authors = [
+    { name = "RonanValadez35", email = "rvaladez2134@gmail.com" }
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pydantic>=2.14.4",
+]
+
+[project.scripts]
+catering-ai-agent = "catering_ai_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
